@@ -1,0 +1,47 @@
+{
+  "evento": {
+    "nome": "Nerd Event Geek 2026",
+    "datas": ["2026-12-18", "2026-12-19"],
+    "local": "Expominas BH, Minas Gerais",
+    "cupomVip": "NERDVIP35",
+    "descontoPercentual": 35
+  },
+  "jogosConfirmados": [
+    {
+      "id": "kof-xv",
+      "titulo": "The King of Fighters XV",
+      "imagem": "img/kof15.jpg",
+      "desenvolvedora": "SNK",
+      "formato": "3v3 Team Battle",
+      "faseFinal": "Top 8 no Palco",
+      "referencias": ["#ShatterAllExpectations", "#OrochiSaga"]
+    },
+    {
+      "id": "sf6",
+      "titulo": "Street Fighter 6",
+      "imagem": "img/sf6.jpg",
+      "desenvolvedora": "Capcom",
+      "formato": "1v1 Torneio Principal",
+      "faseFinal": "Double Elimination",
+      "referencias": ["#Hadouken", "#DriveRush"]
+    },
+    {
+      "id": "tekken-8",
+      "titulo": "Tekken 8",
+      "imagem": "img/tekken8.jpg",
+      "desenvolvedora": "Bandai Namco",
+      "formato": "King of Iron Fist",
+      "faseFinal": "1v1 Competitivo",
+      "referencias": ["#FistMeetsFate", "#ElectricWindGodFist"]
+    },
+    {
+      "id": "marvel-tokon",
+      "titulo": "MARVEL Tōkon: Fighting Souls",
+      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT37FzuLpLsoambyq-eIMF2JZEmO_P19dHmK-bylZon4zN6HFTVyXXX93E&s=10",
+      "desenvolvedora": "Marvel Games / Arc System Works",
+      "formato": "4v4 Tag Team",
+      "faseFinal": "Torneio Especial",
+      "referencias": ["#FightingSouls", "#TagTeamAssist"]
+    }
+  ]
+}
